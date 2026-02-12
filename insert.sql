@@ -1,10 +1,21 @@
 SET FOREIGN_KEY_CHECKS = 0;
 
-TRUNCATE TABLE `focaccia`;
-TRUNCATE TABLE `ingredient`;
-TRUNCATE TABLE `boisson`;
-TRUNCATE TABLE `marque`;
-TRUNCATE TABLE `comprend`;
+DELETE FROM `comprend`;
+DELETE FROM `contient`;
+DELETE FROM `achete`;
+
+DELETE FROM `menu`;
+DELETE FROM `boisson`;
+DELETE FROM `focaccia`;
+DELETE FROM `ingredient`;
+DELETE FROM `marque`;
+DELETE FROM `client`;
+
+ALTER TABLE `focaccia` AUTO_INCREMENT = 1;
+ALTER TABLE `ingredient` AUTO_INCREMENT = 1;
+ALTER TABLE `boisson` AUTO_INCREMENT = 1;
+ALTER TABLE `marque` AUTO_INCREMENT = 1;
+ALTER TABLE `menu` AUTO_INCREMENT = 1;
 
 SET FOREIGN_KEY_CHECKS = 1;
 

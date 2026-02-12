@@ -33,7 +33,7 @@ CREATE TABLE IF NOT EXISTS `achete` (
   `id_client` int(11) NOT NULL,
   `id_menu` int(11) NOT NULL,
   `date_achat` date NOT NULL,
-  PRIMARY KEY (`id_client`,`id_menu`),
+  PRIMARY KEY (`id_client`,`id_menu`,`date_achat`),
   KEY `fk_achete_menu` (`id_menu`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci COMMENT='liaison entre client et menu';
 
@@ -62,8 +62,7 @@ CREATE TABLE IF NOT EXISTS `boisson` (
   `nom` varchar(50) NOT NULL,
   `id_marque` int(11) NOT NULL,
   PRIMARY KEY (`id_boisson`),
-  UNIQUE KEY `nom` (`nom`),
-  UNIQUE KEY `id_marque` (`id_marque`)
+  UNIQUE KEY `nom` (`nom`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci COMMENT='table des boissons';
 
 --

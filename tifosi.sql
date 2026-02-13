@@ -2,6 +2,7 @@ CREATE DATABASE IF NOT EXISTS `tifosi`
 DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci;
 USE `tifosi`;
 
+-- Création d'un administrateur
 CREATE USER IF NOT EXISTS 'john_doe'@'localhost' IDENTIFIED BY 'l22A7a0TUfV1VfSZ';
 GRANT ALL PRIVILEGES ON `tifosi`.* TO 'john_doe'@'localhost' WITH GRANT OPTION;
 FLUSH PRIVILEGES;

@@ -1,3 +1,10 @@
+CREATE DATABASE IF NOT EXISTS `tifosi` 
+DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci;
+USE `tifosi`;
+
+CREATE USER IF NOT EXISTS 'john_doe'@'localhost' IDENTIFIED BY 'l22A7a0TUfV1VfSZ';
+GRANT ALL PRIVILEGES ON `tifosi`.* TO 'john_doe'@'localhost' WITH GRANT OPTION;
+FLUSH PRIVILEGES;
 -- phpMyAdmin SQL Dump
 -- version 5.2.1
 -- https://www.phpmyadmin.net/
